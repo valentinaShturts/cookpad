@@ -1,0 +1,345 @@
+@font-face 
+{
+  font-family: "SegoeUI";
+  src: url("fonts/SegoeUI.woff2") format("woff2"),
+}
+body
+{
+	font-family: "SegoeUI", Arial, sans-serif;
+	color: #4a4a4a;
+}
+*{margin: 0; padding: 0; box-sizing: border-box; /*outline: 1px solid red;*/}
+header
+{
+	width: 80%;
+	padding: 1em;
+	margin: auto;
+	margin-top: 1em;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+nav
+{
+	display: inline-flex;
+	align-items: center;
+}
+section, footer
+{
+	width: 60%; 
+	margin: auto; 
+	padding: 1em;
+	padding-top: 0;
+}
+button
+{
+	height: 45px;
+	padding:1em;
+	border-radius: 1em;
+	border: 1px solid #606060;
+	background: none;
+	margin: 2em 0.7em 2em 0;
+	display: inline-flex;
+	align-items: center;
+}
+.addition{border: 1px solid white;}
+.addition:hover{cursor: pointer;}
+button a
+{
+	text-decoration: none;
+	color: #606060;
+	font-weight: 600;
+	font-size: 16px;
+	margin: 0 0.5em;
+}
+.bt1
+{
+	color: white;
+	background: #FF9933;
+	border: 1px solid #FF9933;
+}
+.bt1:hover{background: #e88b2e;}
+.bt1 a{color: white;}
+.bt2
+{
+	color: #FF9933;
+	border: 1px solid #FF9933;
+}
+.bt2 a{color: #FF9933;}
+.bt3{background: #606060;}
+.bt3:hover{background: #6e6d6d;}
+.bt3 a{color: white;}
+h1
+{
+	font-size: 36px;
+	font-weight: 600;
+}
+h2
+{
+	font-size: 24px;
+	font-weight: 600;
+}
+p
+{
+	font-size: 16px;
+	font-weight: 400;
+}
+
+#borsch
+{
+	display: flex;
+	justify-content: center;
+}
+#borsch .box
+{
+	padding: 1em;
+}
+#borsch .box figure{margin: 1em 0;}
+#borsch .box figure p{font-size: 12px; margin-bottom: 0.5em;}
+.reactions{display: flex; }
+.reactions .smile
+{
+	margin-right: 0.5em;
+	padding: 0.2em 0.5em;
+	background: #ecebe9;
+	border-radius: 1em;
+}
+.reactions .smile:hover{background: #d9d7d4; cursor: pointer;}
+.cooksnaps
+{
+	display: flex;
+	margin: 1.5em 0;
+}
+.cooksnaps p{margin-left: 0.5em;}
+.cooksnaps img
+{
+	border: 1px white solid;
+	border-radius: 0.5em;
+}
+.comments{display: flex; margin-bottom: 2em;}
+.comment
+{
+	width: 16em;
+	padding: 0.5em;
+	margin-right: 0.5em;
+	background: #ecebe9;
+	border-radius: 1em;
+	display: flex;
+	align-items: center;
+}
+.comment img
+{
+	border-radius: 0.5em;
+	margin-right: 0.5em;
+}
+.comment p{font-size: 12px;}
+.profile
+{
+	display: inline-flex;
+	align-items: center;
+	margin-bottom: 1em;
+}
+.profile img{border-radius: 360px; margin-right: 0.5em;}
+.hashtags{color: #FF9933;}
+.hashtags:hover{cursor: pointer;}
+.hashtags p{font-size: 14px;}
+#borsch .box:nth-child(1) img{width: 100%;}
+#borsch .box:nth-child(1){flex-basis: 35%;}
+#borsch .box:nth-child(2){flex-basis: 65%;}
+#receipt
+{
+	display: flex;
+	justify-content: center;
+}
+#receipt div
+{
+	padding: 1em;
+}
+#receipt .ingredients{flex-basis: 35%;}
+#receipt .instruction
+{
+	flex-basis: 65%;
+	border-bottom: 1px solid #ecebe9;
+}
+#receipt h2{margin-bottom: 1em;}
+#receipt .ingredients .box
+{
+	padding: 0.5em 0;
+	border-bottom: 1px dashed #ecebe9;
+}
+#receipt .instruction .box
+{
+	display: flex;
+	padding: 1em 0;
+}
+#receipt .instruction .box div
+{
+	height: 2.5em;
+	padding: 0.5em 1em;
+	background: #606060;
+	border-radius: 360px;
+	color: white;
+	margin-right: 0.5em;
+}
+
+#buttons
+{
+	border-bottom: 1px solid #ecebe9;
+}
+#cooksnaps{border-bottom: 1px solid #ecebe9;}
+.snaps
+{
+	display: flex;
+	justify-content: space-between;
+	margin: 2em 0;
+}
+.cards
+{
+	display: flex; 
+	flex-wrap: wrap;
+}
+.cards .box
+{
+	width: 12em;
+	margin-right: 1em;
+	padding:0.5em;
+	border-radius: 1em;
+	border: 1px solid #ecebe9;
+	background: none;
+	align-items: left;
+	display: flex;
+	flex-direction: column;
+}
+.cards .box .reactions{flex-wrap: wrap;}
+.cards .box .cooksnaps img{width: 100%;}
+.cards .box .cooksnaps{margin: 0; margin-bottom: 0.5em;}
+.cards .box .text{margin-bottom: 1em;}
+#cooksnaps .buttons
+{
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	margin: 2em;
+}
+.link{color: #606060;}
+#id
+{
+	padding: 2em 0;
+	border-bottom: 1px solid #ecebe9;
+	display: flex;
+	justify-content: center;
+}
+.id
+{
+	display: inline-flex;
+	align-items: center;
+}
+.id svg{margin-right: 0.5em;}
+#creator{border-bottom: 1px solid #ecebe9;padding: 2em 0;}
+#creator .profile button a{font-size: 12px;}
+#creator .profile button{margin: 0.5em 0; height: 35px;}
+#similar .cards .box img{width: 100%; border-radius: 0.5em;}
+#similar
+{
+	padding-top: 2em;
+	border-bottom: 1px solid #ecebe9;
+}
+#similar .cards 
+{
+	justify-content: space-between;
+}
+#similar .cards .box{margin-bottom: 1em;}
+#similar h2{margin-bottom: 2em;}
+#similar .cards .box p, h3{margin: 0.5em 0;}
+#similar .bt{text-align: center;}
+footer .box
+{
+	margin: 2em 0;
+}
+footer h4{margin-bottom: 0.8em; font-size: 14px;}
+footer p b{margin-right: 1em;}
+footer{padding-bottom: 0;}
+footer .box.five img:hover{cursor: pointer;}
+footer .box.four svg:hover{cursor: pointer;}
+footer .box.six{margin: 0; text-align: center;}
+
+
+@media screen and (max-width: 425px)
+{
+	header img{width: 30%;}
+	header nav{width: 60%;}
+	header{width: 100%;}
+	section, footer
+	{
+		width: 98%; 
+		margin: auto; 
+		padding: 1em;
+		padding-top: 0;
+	}
+	#borsch{flex-direction: column;}
+	#borsch .box:nth-child(1){width: 90%; margin: auto;}
+	footer .box.six img{width: 100%;}
+	button a
+	{
+		font-size: 14px;
+	}
+	button{margin-bottom: 0.5em;}
+	.cards .box
+	{
+		width: 10em;
+		margin-right: 0.8em;
+	}
+	.comments{flex-direction: column;}
+	.comment{margin-bottom: 0.5em;}
+	#receipt{flex-direction: column;}
+	#creator{padding: 2em;}
+}
+@media screen and (min-width: 426px) and (max-width: 768px)
+{
+	header{width: 95%;}
+	section, footer
+	{
+		width: 95%; 
+		margin: auto; 
+		padding: 1em;
+		padding-top: 0;
+	}
+	#borsch{flex-direction: column;}
+	#borsch .box:nth-child(1){width: 90%; margin: auto;}
+	footer .box.six img{width: 100%;}
+	button a
+	{
+		font-size: 14px;
+	}
+	.cards .box
+	{
+		width: 14em;
+		margin-right: 0.5em;
+	}
+}
+@media screen and (min-width: 769px) and (max-width: 1300px)
+{
+	header{width: 95%;}
+	section, footer
+	{
+		width: 90%; 
+		margin: auto; 
+		padding: 1em;
+		padding-top: 0;
+	}
+	button a
+	{
+		font-size: 14px;
+	}
+	#borsch .box:nth-child(1){flex-basis: 30%;}
+	#borsch .box:nth-child(2){flex-basis: 70%;}
+	#receipt .ingredients{flex-basis: 30%;}
+	#receipt .instruction{flex-basis: 70%;}
+	footer .box.six img{width: 100%;}
+	.cards .box
+	{
+		width: 18em;
+		margin-right: 0.5em;
+	}
+}
